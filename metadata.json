@@ -1,0 +1,6 @@
+{
+  "name": "Brothers Games",
+  "description": "Loja especializada em consoles PlayStation e Xbox, jogos físicos, controles e colecionáveis em Baixo Guandu - ES. Jogatina garantida com qualidade, procedência e preço de brother.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
